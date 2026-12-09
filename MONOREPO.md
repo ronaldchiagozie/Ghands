@@ -29,7 +29,7 @@ Requires `package.json` → `"main": "expo-router/entry"` (already set).
 eas build -p ios --profile production
 ```
 
-Bundle: `com.bendee.GHands` — project id in `app.config.js`.
+Bundle: `com.ghandstech.ghands` — project id in `app.config.js`.
 
 ## Provider app
 

@@ -30,7 +30,7 @@ module.exports = {
     ios: {
       icon: './assets/images/app-icon.png',
       supportsTablet: true,
-      bundleIdentifier: 'com.bendee.GHands',
+      bundleIdentifier: 'com.ghandstech.ghands',
       config: { googleMapsApiKey },
       infoPlist: {
         NSCameraUsageDescription:
@@ -59,7 +59,7 @@ module.exports = {
       edgeToEdgeEnabled: false,
       predictiveBackGestureEnabled: false,
       softwareKeyboardLayoutMode: 'pan',
-      package: 'com.bendee.GHands',
+      package: 'com.ghandstech.ghands',
       permissions: [
         'android.permission.CAMERA',
         'android.permission.READ_EXTERNAL_STORAGE',
