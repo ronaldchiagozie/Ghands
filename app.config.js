@@ -24,7 +24,7 @@ module.exports = {
     extra: {
       appRole: 'client',
       eas: {
-        projectId: '82fb8167-b26b-4fcf-84c2-fb858f717a03',
+        projectId: '78497664-e9b0-4f8c-84e5-7587a64b0acb',
       },
     },
     ios: {
